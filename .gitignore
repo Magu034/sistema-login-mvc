@@ -1,0 +1,14 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Dependencias (si usas Node.js después)
+node_modules/
+
+# Archivos temporales
+*.log
+*.tmp
